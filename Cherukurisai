@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sai Krishna Cherukuri | Telangana</title>
+<meta name="description" content="Official personal website of Sai Krishna Cherukuri, based in Telangana, India.">
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+  text-align: center;
+}
+header {
+  padding: 65px 15px;
+  background: #192943;
+}
+h1 { color: #eac36b; font-size: 34px; }
+h2 { color: #eac36b; }
+section {
+  background: #22334c;
+  margin: 22px auto;
+  padding: 25px;
+  border-radius: 14px;
+  max-width: 650px;
+  width: 85%;
+}
+p { line-height: 1.8; }
+a { color: #f1cf83; }
+footer { padding: 25px; color: #bbb; }
+</style>
+</head>
+<body>
+<header>
+<h1>Sai Krishna Cherukuri</h1>
+<p>Telangana, India</p>
+<p>Welcome to my personal website</p>
+</header>
+
+<section>
+<h2>About Me</h2>
+<p>I am Sai Krishna Cherukuri, based in Telangana, India.</p>
+<p>Interested in public life, social connections and Telugu cinema.</p>
+</section>
+
+<section>
+<h2>My Interests</h2>
+<p>Public life | Social activities | Telugu Entertainment</p>
+</section>
+
+<section>
+<h2>Connect With Me</h2>
+<p>Instagram: <a href="https://www.instagram.com/saikrishna_chh/">@saikrishna_chh</a></p>
+<p>Snapchat: SaiCherukuri98</p>
+</section>
+
+<footer>
+<p>Personal website of Sai Krishna Cherukuri</p>
+</footer>
+</body>
+</html>
